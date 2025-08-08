@@ -1,0 +1,38 @@
+#IncludeRegexLine: ^[ 	]*[#%][ 	]*(include|import)[ 	]*[<"]([^">]+)([">])
+
+#IncludeRegexScan: ^.*$
+
+#IncludeRegexComplain: ^$
+
+#IncludeRegexTransform: 
+
+../Service/include/SharedMemory.h
+string
+-
+sys/ipc.h
+-
+sys/shm.h
+-
+cstring
+-
+random
+-
+chrono
+-
+openssl/md5.h
+-
+fstream
+-
+iomanip
+-
+sstream
+-
+
+/home/zxw/project/Service/src/SharedMemory.cpp
+SharedMemory.h
+/home/zxw/project/Service/src/SharedMemory.h
+iostream
+-
+errno.h
+-
+

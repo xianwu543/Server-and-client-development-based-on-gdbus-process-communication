@@ -1,0 +1,1 @@
+/usr/bin/c++     CMakeFiles/server_release.dir/src/TestService.cpp.o CMakeFiles/server_release.dir/src/DBusService.cpp.o CMakeFiles/server_release.dir/src/SharedMemory.cpp.o CMakeFiles/server_release.dir/src/ConfigManager.cpp.o  -o build/server_release -lgio-2.0 -lgobject-2.0 -lglib-2.0 -lssl -lcrypto 

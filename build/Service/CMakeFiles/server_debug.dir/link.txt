@@ -1,0 +1,1 @@
+/usr/bin/c++     CMakeFiles/server_debug.dir/src/TestService.cpp.o CMakeFiles/server_debug.dir/src/DBusService.cpp.o CMakeFiles/server_debug.dir/src/SharedMemory.cpp.o CMakeFiles/server_debug.dir/src/ConfigManager.cpp.o  -o build/server_debug -lgio-2.0 -lgobject-2.0 -lglib-2.0 -lssl -lcrypto 

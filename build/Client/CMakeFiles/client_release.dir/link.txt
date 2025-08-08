@@ -1,0 +1,1 @@
+/usr/bin/c++     CMakeFiles/client_release.dir/src/TestClient.cpp.o  -o build/client_release  -L/home/zxw/project/Client/../Service/build -Wl,-rpath,/home/zxw/project/Client/../Service/build:/home/zxw/project/build/Service/build ../Service/build/libtraining.so -lgio-2.0 -lgobject-2.0 -lglib-2.0 -lssl -lcrypto 

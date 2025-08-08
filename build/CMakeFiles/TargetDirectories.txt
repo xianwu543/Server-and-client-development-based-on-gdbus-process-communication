@@ -1,0 +1,13 @@
+/home/zxw/project/build/CMakeFiles/rebuild_cache.dir
+/home/zxw/project/build/CMakeFiles/edit_cache.dir
+/home/zxw/project/build/Service/CMakeFiles/rebuild_cache.dir
+/home/zxw/project/build/Service/CMakeFiles/edit_cache.dir
+/home/zxw/project/build/Service/CMakeFiles/server_release.dir
+/home/zxw/project/build/Service/CMakeFiles/training_debug.dir
+/home/zxw/project/build/Service/CMakeFiles/server_debug.dir
+/home/zxw/project/build/Service/CMakeFiles/training.dir
+/home/zxw/project/build/Client/CMakeFiles/edit_cache.dir
+/home/zxw/project/build/Client/CMakeFiles/test_client.dir
+/home/zxw/project/build/Client/CMakeFiles/rebuild_cache.dir
+/home/zxw/project/build/Client/CMakeFiles/client_debug.dir
+/home/zxw/project/build/Client/CMakeFiles/client_release.dir
